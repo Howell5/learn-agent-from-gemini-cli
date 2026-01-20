@@ -1,0 +1,19 @@
+{
+  "name": "learn-agent-from-gemini-cli",
+  "version": "1.0.0",
+  "description": "Learn how to build AI Agents by studying gemini-cli source code",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs"
+  },
+  "keywords": ["ai-agent", "gemini", "tutorial", "vitepress"],
+  "author": "howell5",
+  "license": "MIT",
+  "devDependencies": {
+    "mermaid": "^11.12.2",
+    "vitepress": "^1.6.4",
+    "vitepress-plugin-mermaid": "^2.0.17"
+  }
+}
