@@ -64,4 +64,4 @@ flowchart TD
 
 ## Next
 
-Learn about state management: [State & Context →](/en/agent-loop/state-and-context)
+Learn about state management: [State & Context →](./state-and-context)

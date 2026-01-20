@@ -167,4 +167,4 @@ bundle/gemini.js  # 包含所有依赖的单文件
 
 ## 下一步
 
-了解了项目结构，接下来深入 Core 包的实现：[Core 包解析 →](/zh/source-walkthrough/core-package)
+了解了项目结构，接下来深入 Core 包的实现：[Core 包解析 →](./core-package)

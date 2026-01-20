@@ -8,7 +8,7 @@ hero:
   actions:
     - theme: brand
       text: Start Learning
-      link: /en/concepts/what-is-agent
+      link: /concepts/what-is-agent
     - theme: alt
       text: View Source
       link: https://github.com/google-gemini/gemini-cli

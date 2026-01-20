@@ -159,4 +159,4 @@ LLM 会根据工具返回的结果调整策略。比如文件不存在时，可�
 
 ## 下一步
 
-理解了 ReAct 模式，接下来学习如何与 LLM API 交互：[LLM API 交互 →](/zh/fundamentals/llm-api)
+理解了 ReAct 模式，接下来学习如何与 LLM API 交互：[LLM API 交互 →](../fundamentals/llm-api)

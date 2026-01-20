@@ -87,4 +87,4 @@ class ChatCompressionService {
 
 ## Next
 
-Learn about preventing infinite loops: [Loop Detection →](/en/agent-loop/loop-detection)
+Learn about preventing infinite loops: [Loop Detection →](./loop-detection)

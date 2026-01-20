@@ -93,4 +93,4 @@ if (calls?.length) {
 
 ## Next
 
-Learn about tool interface design: [Tool Interface Design →](/en/tools/tool-interface)
+Learn about tool interface design: [Tool Interface Design →](./tool-interface)

@@ -318,4 +318,4 @@ const functionDeclarations = tools.map(t => t.schema)
 
 ## 下一步
 
-了解了工具接口设计，接下来看 gemini-cli 有哪些内置工具：[内置工具分析 →](/zh/tools/builtin-tools)
+了解了工具接口设计，接下来看 gemini-cli 有哪些内置工具：[内置工具分析 →](./builtin-tools)

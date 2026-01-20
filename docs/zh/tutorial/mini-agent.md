@@ -294,4 +294,4 @@ const tools = {
 
 ## 下一步
 
-在此基础上添加更多功能：[扩展功能 →](/zh/tutorial/extending)
+在此基础上添加更多功能：[扩展功能 →](./extending)

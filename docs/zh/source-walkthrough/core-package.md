@@ -329,4 +329,4 @@ interface ServerTool {
 
 ## 下一步
 
-源码走读完成，接下来动手实践：[构建迷你 Agent →](/zh/tutorial/mini-agent)
+源码走读完成，接下来动手实践：[构建迷你 Agent →](../tutorial/mini-agent)

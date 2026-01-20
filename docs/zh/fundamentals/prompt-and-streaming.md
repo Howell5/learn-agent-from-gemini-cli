@@ -206,4 +206,4 @@ streamingAgent()
 
 ## 下一步
 
-了解了 API 基础，接下来深入学习工具系统：[Function Calling 原理 →](/zh/tools/function-calling)
+了解了 API 基础，接下来深入学习工具系统：[Function Calling 原理 →](../tools/function-calling)

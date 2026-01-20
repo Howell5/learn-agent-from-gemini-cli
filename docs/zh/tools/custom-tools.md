@@ -326,4 +326,4 @@ return { error: error.message } // 可能不够清晰
 
 ## 下一步
 
-工具系统讲完了，接下来学习 Agent 循环的实现：[循环结构 →](/zh/agent-loop/loop-structure)
+工具系统讲完了，接下来学习 Agent 循环的实现：[循环结构 →](../agent-loop/loop-structure)

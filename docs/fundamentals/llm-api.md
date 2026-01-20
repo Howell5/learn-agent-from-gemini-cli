@@ -98,4 +98,4 @@ if (functionCalls?.length) {
 
 ## Next
 
-Learn about streaming and System Prompts: [Prompt & Streaming →](/en/fundamentals/prompt-and-streaming)
+Learn about streaming and System Prompts: [Prompt & Streaming →](./prompt-and-streaming)

@@ -85,4 +85,4 @@ interface ServerTool {
 
 ## Next
 
-Build your own Agent: [Mini Agent →](/en/tutorial/mini-agent)
+Build your own Agent: [Mini Agent →](../tutorial/mini-agent)

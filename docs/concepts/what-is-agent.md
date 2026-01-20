@@ -85,4 +85,4 @@ class GeminiClient {
 
 ## Next
 
-Learn more about the pattern behind Agent reasoning: [ReAct Pattern →](/en/concepts/react-pattern)
+Learn more about the pattern behind Agent reasoning: [ReAct Pattern →](./react-pattern)

@@ -59,4 +59,4 @@ packages/core/src/
 
 ## Next
 
-Deep dive into core package: [Core Package →](/en/source-walkthrough/core-package)
+Deep dive into core package: [Core Package →](./core-package)

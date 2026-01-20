@@ -64,4 +64,4 @@ async execute({ command, timeout = 30000 }) {
 
 ## Next
 
-Learn to create custom tools: [Custom Tools →](/en/tools/custom-tools)
+Learn to create custom tools: [Custom Tools →](./custom-tools)

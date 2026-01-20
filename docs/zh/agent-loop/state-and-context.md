@@ -260,4 +260,4 @@ class ConversationManager {
 
 ## 下一步
 
-状态管理讲完了，接下来学习如何防止 Agent 陷入无限循环：[循环检测 →](/zh/agent-loop/loop-detection)
+状态管理讲完了，接下来学习如何防止 Agent 陷入无限循环：[循环检测 →](./loop-detection)

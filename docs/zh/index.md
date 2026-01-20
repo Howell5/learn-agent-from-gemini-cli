@@ -65,4 +65,4 @@ while (true) {
 }
 ```
 
-想了解更多？[开始学习 →](/zh/concepts/what-is-agent)
+想了解更多？[开始学习 →](./concepts/what-is-agent)

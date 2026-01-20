@@ -278,4 +278,4 @@ class Agent {
 
 ## 下一步
 
-Agent 循环讲完了，接下来走读 gemini-cli 源码：[项目结构 →](/zh/source-walkthrough/project-structure)
+Agent 循环讲完了，接下来走读 gemini-cli 源码：[项目结构 →](../source-walkthrough/project-structure)

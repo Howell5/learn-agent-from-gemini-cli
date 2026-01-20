@@ -69,4 +69,4 @@ const readFileTool: ServerTool = {
 
 ## Next
 
-See built-in tool implementations: [Built-in Tools →](/en/tools/builtin-tools)
+See built-in tool implementations: [Built-in Tools →](./builtin-tools)

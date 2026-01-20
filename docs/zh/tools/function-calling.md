@@ -255,4 +255,4 @@ async execute(args) {
 
 ## 下一步
 
-了解了 Function Calling 的原理，接下来看 gemini-cli 如何设计工具接口：[工具接口设计 →](/zh/tools/tool-interface)
+了解了 Function Calling 的原理，接下来看 gemini-cli 如何设计工具接口：[工具接口设计 →](./tool-interface)

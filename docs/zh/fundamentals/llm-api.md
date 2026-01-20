@@ -186,4 +186,4 @@ main()
 
 ## 下一步
 
-了解了基本的 API 交互，接下来学习如何构建 Prompt 和处理流式响应：[Prompt 与流式响应 →](/zh/fundamentals/prompt-and-streaming)
+了解了基本的 API 交互，接下来学习如何构建 Prompt 和处理流式响应：[Prompt 与流式响应 →](./prompt-and-streaming)

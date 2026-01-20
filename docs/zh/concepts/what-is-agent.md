@@ -135,4 +135,4 @@ async function runAgent(userMessage: string) {
 
 ## 下一步
 
-了解了 Agent 是什么，接下来学习 Agent 背后的思维模式：[ReAct 模式 →](/zh/concepts/react-pattern)
+了解了 Agent 是什么，接下来学习 Agent 背后的思维模式：[ReAct 模式 →](./react-pattern)

@@ -90,4 +90,4 @@ if (functionCalls.length) {
 
 ## Next
 
-Dive into the tool system: [Function Calling →](/en/tools/function-calling)
+Dive into the tool system: [Function Calling →](../tools/function-calling)

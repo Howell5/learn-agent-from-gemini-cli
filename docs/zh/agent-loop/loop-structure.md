@@ -290,4 +290,4 @@ async function agentLoop(
 
 ## 下一步
 
-了解了循环结构，接下来学习状态和上下文管理：[状态与上下文管理 →](/zh/agent-loop/state-and-context)
+了解了循环结构，接下来学习状态和上下文管理：[状态与上下文管理 →](./state-and-context)

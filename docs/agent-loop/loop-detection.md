@@ -88,4 +88,4 @@ class ErrorTracker {
 
 ## Next
 
-See the full project structure: [Project Structure →](/en/source-walkthrough/project-structure)
+See the full project structure: [Project Structure →](../source-walkthrough/project-structure)

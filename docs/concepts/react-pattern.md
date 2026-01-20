@@ -95,4 +95,4 @@ async function agentLoop(task: string) {
 
 ## Next
 
-Understand how to interact with LLM APIs: [LLM API Interaction →](/en/fundamentals/llm-api)
+Understand how to interact with LLM APIs: [LLM API Interaction →](../fundamentals/llm-api)

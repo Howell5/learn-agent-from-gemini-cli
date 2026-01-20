@@ -171,4 +171,4 @@ This mini Agent demonstrates:
 
 ## Next
 
-Add more features: [Extending →](/en/tutorial/extending)
+Add more features: [Extending →](./extending)

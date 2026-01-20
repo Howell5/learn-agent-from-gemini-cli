@@ -7,6 +7,83 @@ export default withMermaid(
     description: 'Learn how to build AI Agents by studying gemini-cli source code',
 
     locales: {
+      root: {
+        label: 'English',
+        lang: 'en-US',
+        themeConfig: {
+          nav: [
+            { text: 'Concepts', link: '/concepts/what-is-agent' },
+            { text: 'API', link: '/fundamentals/llm-api' },
+            { text: 'Tools', link: '/tools/function-calling' },
+            { text: 'Loop', link: '/agent-loop/loop-structure' },
+            { text: 'Source', link: '/source-walkthrough/project-structure' },
+            { text: 'Tutorial', link: '/tutorial/mini-agent' }
+          ],
+
+          sidebar: [
+            {
+              text: 'Core Concepts',
+              items: [
+                { text: 'What is AI Agent', link: '/concepts/what-is-agent' },
+                { text: 'ReAct Pattern', link: '/concepts/react-pattern' }
+              ]
+            },
+            {
+              text: 'LLM API Basics',
+              items: [
+                { text: 'LLM API Interaction', link: '/fundamentals/llm-api' },
+                { text: 'Prompt & Streaming', link: '/fundamentals/prompt-and-streaming' }
+              ]
+            },
+            {
+              text: 'Tool System',
+              items: [
+                { text: 'Function Calling', link: '/tools/function-calling' },
+                { text: 'Tool Interface Design', link: '/tools/tool-interface' },
+                { text: 'Built-in Tools', link: '/tools/builtin-tools' },
+                { text: 'Custom Tools', link: '/tools/custom-tools' }
+              ]
+            },
+            {
+              text: 'Agent Loop',
+              items: [
+                { text: 'Loop Structure', link: '/agent-loop/loop-structure' },
+                { text: 'State & Context', link: '/agent-loop/state-and-context' },
+                { text: 'Loop Detection', link: '/agent-loop/loop-detection' }
+              ]
+            },
+            {
+              text: 'Source Walkthrough',
+              items: [
+                { text: 'Project Structure', link: '/source-walkthrough/project-structure' },
+                { text: 'Core Package', link: '/source-walkthrough/core-package' }
+              ]
+            },
+            {
+              text: 'Tutorial',
+              items: [
+                { text: 'Build Mini Agent', link: '/tutorial/mini-agent' },
+                { text: 'Extending', link: '/tutorial/extending' }
+              ]
+            }
+          ],
+
+          outline: {
+            label: 'On this page'
+          },
+
+          docFooter: {
+            prev: 'Previous',
+            next: 'Next'
+          },
+
+          footer: {
+            message: 'Learn AI Agent development through real source code',
+            copyright: 'Apache 2.0 Licensed'
+          }
+        }
+      },
+
       zh: {
         label: '中文',
         lang: 'zh-CN',
@@ -83,84 +160,6 @@ export default withMermaid(
             copyright: 'Apache 2.0 Licensed'
           }
         }
-      },
-
-      en: {
-        label: 'English',
-        lang: 'en-US',
-        link: '/en/',
-        themeConfig: {
-          nav: [
-            { text: 'Concepts', link: '/en/concepts/what-is-agent' },
-            { text: 'API', link: '/en/fundamentals/llm-api' },
-            { text: 'Tools', link: '/en/tools/function-calling' },
-            { text: 'Loop', link: '/en/agent-loop/loop-structure' },
-            { text: 'Source', link: '/en/source-walkthrough/project-structure' },
-            { text: 'Tutorial', link: '/en/tutorial/mini-agent' }
-          ],
-
-          sidebar: [
-            {
-              text: 'Core Concepts',
-              items: [
-                { text: 'What is AI Agent', link: '/en/concepts/what-is-agent' },
-                { text: 'ReAct Pattern', link: '/en/concepts/react-pattern' }
-              ]
-            },
-            {
-              text: 'LLM API Basics',
-              items: [
-                { text: 'LLM API Interaction', link: '/en/fundamentals/llm-api' },
-                { text: 'Prompt & Streaming', link: '/en/fundamentals/prompt-and-streaming' }
-              ]
-            },
-            {
-              text: 'Tool System',
-              items: [
-                { text: 'Function Calling', link: '/en/tools/function-calling' },
-                { text: 'Tool Interface Design', link: '/en/tools/tool-interface' },
-                { text: 'Built-in Tools', link: '/en/tools/builtin-tools' },
-                { text: 'Custom Tools', link: '/en/tools/custom-tools' }
-              ]
-            },
-            {
-              text: 'Agent Loop',
-              items: [
-                { text: 'Loop Structure', link: '/en/agent-loop/loop-structure' },
-                { text: 'State & Context', link: '/en/agent-loop/state-and-context' },
-                { text: 'Loop Detection', link: '/en/agent-loop/loop-detection' }
-              ]
-            },
-            {
-              text: 'Source Walkthrough',
-              items: [
-                { text: 'Project Structure', link: '/en/source-walkthrough/project-structure' },
-                { text: 'Core Package', link: '/en/source-walkthrough/core-package' }
-              ]
-            },
-            {
-              text: 'Tutorial',
-              items: [
-                { text: 'Build Mini Agent', link: '/en/tutorial/mini-agent' },
-                { text: 'Extending', link: '/en/tutorial/extending' }
-              ]
-            }
-          ],
-
-          outline: {
-            label: 'On this page'
-          },
-
-          docFooter: {
-            prev: 'Previous',
-            next: 'Next'
-          },
-
-          footer: {
-            message: 'Learn AI Agent development through real source code',
-            copyright: 'Apache 2.0 Licensed'
-          }
-        }
       }
     },
 
@@ -170,7 +169,7 @@ export default withMermaid(
       },
 
       socialLinks: [
-        { icon: 'github', link: 'https://github.com/google-gemini/gemini-cli' }
+        { icon: 'github', link: 'https://github.com/Howell5/learn-agent-from-gemini-cli' }
       ]
     },
 

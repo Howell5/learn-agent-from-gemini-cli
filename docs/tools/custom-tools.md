@@ -74,4 +74,4 @@ const gitStatusTool: ServerTool = {
 
 ## Next
 
-Understand the Agent loop: [Loop Structure →](/en/agent-loop/loop-structure)
+Understand the Agent loop: [Loop Structure →](../agent-loop/loop-structure)
